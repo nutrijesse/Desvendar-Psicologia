@@ -157,9 +157,9 @@ section{ padding: 96px 0; position:relative; }
 .reveal.in{ opacity:1; transform:none; }
 
 /* ---------- CURRICULO — horizontal wave timeline (grid-based, self-sizing) ---------- */
-.wave-grid{ position:relative; display:grid; grid-template-columns: repeat(8, minmax(112px, 1fr)); grid-template-rows: auto auto auto 70px auto auto auto; column-gap: 10px; padding: 50px 0 40px; z-index:1; }
+.wave-grid{ position:relative; display:grid; grid-template-columns: repeat(9, minmax(92px, 1fr)); grid-template-rows: auto auto auto 70px auto auto auto; column-gap: 8px; padding: 50px 0 40px; z-index:1; }
 .wave-bg-svg{ display:none; }
-.wave-guideline{ grid-row:4; grid-column:1 / -1; align-self:center; height:70px; }
+.wave-guideline{ grid-row:4; grid-column:1 / -1; align-self:center; height:70px; width:100%; min-width:0; }
 .w-dot{ grid-row:4; width:14px; height:14px; border-radius:50%; background:var(--paper); border:3px solid var(--accent); justify-self:center; align-self:center; z-index:2; }
 .w-connector{ width:0; min-height:34px; border-left:2px dashed rgba(185,133,47,0.6); justify-self:center; }
 .w-connector.peak{ grid-row:3; align-self:end; }
@@ -167,17 +167,17 @@ section{ padding: 96px 0; position:relative; }
 .w-year{ font-family:'Playfair Display', serif; font-weight:800; font-style:italic; font-size:1.9rem; color:var(--primary-dark); justify-self:center; line-height:1; margin: 8px 0; }
 .w-year.peak{ grid-row:2; align-self:end; margin-bottom:2px; }
 .w-year.trough{ grid-row:6; align-self:start; margin-top:2px; }
-.w-card{ background:var(--bg-sage); border-radius:18px; padding:18px 12px 20px; text-align:center; box-shadow:0 14px 26px -16px rgba(35,50,45,0.35); transition: transform .3s cubic-bezier(.2,.8,.3,1.3), box-shadow .3s ease; width:100%; justify-self:stretch; }
+.w-card{ background:var(--bg-sage); border-radius:18px; padding:16px 8px 18px; text-align:center; box-shadow:0 14px 26px -16px rgba(35,50,45,0.35); transition: transform .3s cubic-bezier(.2,.8,.3,1.3), box-shadow .3s ease; width:100%; justify-self:stretch; }
 .w-card.peak{ grid-row:1; align-self:end; }
 .w-card.trough{ grid-row:7; align-self:start; }
 .w-card:hover{ transform:translateY(-6px) scale(1.07); box-shadow:0 26px 44px -16px rgba(35,50,45,0.45); z-index:6; position:relative; }
 .w-type{ font-family:'Playfair Display', serif; font-style:italic; font-weight:800; font-size:0.92rem; text-transform:uppercase; letter-spacing:0.01em; color:var(--accent); margin-bottom:8px; }
-.w-inst{ font-family:'Public Sans',sans-serif; font-size:0.82rem; color:var(--ink-soft); margin:8px 0 0; line-height:1.3; }
-.w-logo{ width:88px; height:64px; margin:0 auto 10px; display:flex; align-items:center; justify-content:center; }
+.w-inst{ font-family:'Public Sans',sans-serif; font-size:0.78rem; color:var(--ink-soft); margin:8px 0 0; line-height:1.3; }
+.w-logo{ width:76px; height:56px; margin:0 auto 10px; display:flex; align-items:center; justify-content:center; }
 .w-logo img{ max-width:100%; max-height:100%; object-fit:contain; transition: transform .3s cubic-bezier(.2,.8,.3,1.3); }
 .w-card:hover .w-logo img{ transform:scale(1.15); }
 .w-logo.empty{ font-family:'Playfair Display',serif; font-style:italic; color:var(--accent); font-size:1.3rem; }
-.w-card h3{ font-family:'Playfair Display', serif; font-style:italic; font-weight:600; font-size:0.92rem; margin:0; line-height:1.28; }
+.w-card h3{ font-family:'Playfair Display', serif; font-style:italic; font-weight:600; font-size:0.86rem; margin:0; line-height:1.28; }
 @media (max-width: 1080px) and (min-width: 761px){
   .wave-grid{ column-gap:8px; }
   .w-logo{ width:64px; height:48px; }
@@ -189,7 +189,7 @@ section{ padding: 96px 0; position:relative; }
 @media (max-width: 760px){ .wave-grid{ display:none !important; } .timeline{ display:block !important; } }
 
 /* ---------- CURRICULO — vertical timeline (mobile fallback) ---------- */
-.wave-outer{ border: 1.5px solid rgba(185,133,47,0.55); border-radius: 32px; padding: 8px 28px; overflow-x:auto; }
+.wave-outer{ border: 1.5px solid rgba(185,133,47,0.55); border-radius: 32px; padding: 8px 18px; overflow-x:auto; }
 .timeline{ display:none; position:relative; padding: 30px 26px 30px 64px; z-index:1; border: 1.5px solid rgba(185,133,47,0.55); border-radius: 26px; }
 .timeline::before{ content:''; position:absolute; left:7px; top:8px; bottom:8px; width:1.5px; background: linear-gradient(var(--accent), var(--line)); }
 .t-item{ position:relative; padding-bottom: 30px; display:grid; grid-template-columns: 84px 1fr; gap:22px; align-items:center; }
