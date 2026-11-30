@@ -108,13 +108,13 @@ def page(title, desc, body, canonical, active=None, og_type="website"):
           {FOOT_SVG}
           <h3>Desvendar Psicologia</h3>
         </div>
-        <p class="brand-tag">Psicoterapia clínica com Janete de Paiva Borges — online para todo o Brasil e presencial em Lagoa Santa – MG.</p>
+        <p class="brand-tag">Psicoterapia clínica com Janete de Paiva Borges — online para todo o Brasil e exterior, e presencial em Lagoa Santa – MG.</p>
       </div>
       <div>
         <h4>Contato</h4>
         <div class="contact-line">📱 <a class="link" href="https://wa.me/5531998517396">(31) 9 9851-7396</a></div>
         <div class="contact-line">✉️ <a class="link" href="mailto:psicjan@yahoo.com.br">psicjan@yahoo.com.br</a></div>
-        <div class="contact-line">📍 Presencial em Lagoa Santa – MG<br>Online para todo o Brasil</div>
+        <div class="contact-line">📍 Presencial em Lagoa Santa – MG<br>Online para todo o Brasil e exterior</div>
       </div>
       <div>
         <h4>Navegação</h4>
