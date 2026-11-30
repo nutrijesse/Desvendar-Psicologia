@@ -198,7 +198,6 @@ def build_abordagens():
   <div class="wrap">
     <p class="page-kicker">Como eu trabalho</p>
     <h1>Abordagens</h1>
-    <p class="page-lead">Cada pessoa é única, e o trabalho também. Meu trabalho se apoia em abordagens que conversam entre si, e a combinação é pensada a partir do que você traz e do que faz sentido para o seu momento.</p>
     <div class="page-chips">
       {chips}
     </div>
