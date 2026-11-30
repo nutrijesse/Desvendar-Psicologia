@@ -3,4 +3,4 @@ deployment:
   tasks:
     - export DEPLOYPATH=$HOME/public_html/
     - /bin/cp index.html $DEPLOYPATH
-    - /bin/cp -R assets $DEPLOYPATH
+    - for d in assets abordagens blog morrer-de-amor-pode-nao-ser-so-poesia gerenciamento-do-tempo-onipotencia-e-competitividadeouse-voce-acredita-que-e-possivel-gerenciar-o-tempo como-e-a-consulta-e-o-tratamento-comigo sobre-a-orientacao-vocacional-profissional angustia-e-psicoterapia; do /bin/cp -R "$d" $DEPLOYPATH; done
