@@ -171,7 +171,7 @@ ABORDAGENS = [
     ("EMDR", "Terapia do Trauma",
      ["Abordagem reconhecida pela OMS, com intervenções eficientes baseadas em evidências. Surgiu das descobertas da neurociência e se baseia na estimulação bilateral do cérebro, por meio de movimentos oculares, para o reprocessamento de memórias traumáticas e de eventos adversos.",
       "Faço uso do EMDR em situações específicas: quando as questões trazidas ao consultório se relacionam a eventos traumáticos ou muito estressores, presentes ou passados, que não foram adequadamente processados e podem estar na base dos sintomas atuais."]),
-    ("Fenomenologia Existencial", "Uma das bases da Gestalt-terapia",
+    ("Existencial Fenomenológico", "Uma das bases da Gestalt-terapia",
      ["Aqui, a atitude do terapeuta é oferecer um espaço de cuidado e atenção plena, sem interpretações teóricas rígidas e prévias, para que você possa desvelar as muitas possibilidades de existir no mundo, para além das imposições externas do cotidiano.",
       "O espaço terapêutico se torna um abrigo de franca interlocução e sem direcionamentos, em que você pode expressar limites, medos e expectativas, atribuir às suas experiências os seus próprios significados e conduzir as escolhas mais condizentes com o seu modo próprio de existir."]),
 ]
@@ -214,7 +214,7 @@ def build_abordagens():
 
 {CTA}'''
     return page("Abordagens — Desvendar Psicologia | Janete de Paiva Borges",
-                "TCC, Gestalt-Terapia, EMDR e Fenomenologia Existencial: as abordagens do trabalho de Janete de Paiva Borges.",
+                "TCC, Gestalt-Terapia, EMDR e Existencial Fenomenológico: as abordagens do trabalho de Janete de Paiva Borges.",
                 body, "/abordagens/", active="Abordagens")
 
 # ----------------------------------------------------------------------- BLOG
