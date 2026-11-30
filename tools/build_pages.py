@@ -161,25 +161,19 @@ CTA = f'''<section class="cta-section">
 
 # ----------------------------------------------------------------- ABORDAGENS
 ABORDAGENS = [
-    ("Gestalt-Terapia", "A base do meu trabalho",
-     ["Considera o contexto total de vida da pessoa e vai além da cognição e da racionalidade: valoriza o contato e o reconhecimento de todos os sentimentos e sensações experimentados, e busca o que há de singular e positivo em cada um.",
-      "Defende a integração entre pensamentos e corpo, para ampliar a consciência de si e do modo como vivemos e nos relacionamos, abrindo possibilidades e escolhas mais acertadas. Sentimentos, pensamentos e comportamentos são olhados no presente, sem desconsiderar o passado.",
-      "A relação com o terapeuta é horizontal, ao mesmo tempo apoiadora e confrontativa. O propósito é ajudar você, ao longo do tempo, a desenvolver autorregulação, autoaceitação e autoconfiança, usando os seus próprios recursos para superar impasses."]),
-    ("Fenomenologia Existencial", "Uma das bases da Gestalt-terapia",
-     ["Aqui, a atitude do terapeuta é oferecer um espaço de cuidado e atenção plena, sem interpretações teóricas rígidas e prévias, para que você possa desvelar as muitas possibilidades de existir no mundo, para além das imposições externas do cotidiano.",
-      "O espaço terapêutico se torna um abrigo de franca interlocução e sem direcionamentos, em que você pode expressar limites, medos e expectativas, atribuir às suas experiências os seus próprios significados e conduzir as escolhas mais condizentes com o seu modo próprio de existir."]),
     ("TCC", "Terapia Cognitivo-Comportamental",
      ["Parte da relação entre pensamentos, emoções e comportamentos. O trabalho é identificar padrões de pensamento e de ação que mantêm o sofrimento e construir, passo a passo, formas mais flexíveis e funcionais de lidar com as situações.",
       "É uma abordagem mais estruturada, com objetivos definidos em conjunto e estratégias práticas, que podem incluir atividades para fazer entre as sessões."]),
+    ("Gestalt-Terapia", "Uma das bases do meu trabalho",
+     ["Considera o contexto total de vida da pessoa e vai além da cognição e da racionalidade: valoriza o contato e o reconhecimento de todos os sentimentos e sensações experimentados, e busca o que há de singular e positivo em cada um.",
+      "Defende a integração entre pensamentos e corpo, para ampliar a consciência de si e do modo como vivemos e nos relacionamos, abrindo possibilidades e escolhas mais acertadas. Sentimentos, pensamentos e comportamentos são olhados no presente, sem desconsiderar o passado.",
+      "A relação com o terapeuta é horizontal, ao mesmo tempo apoiadora e confrontativa. O propósito é ajudar você, ao longo do tempo, a desenvolver autorregulação, autoaceitação e autoconfiança, usando os seus próprios recursos para superar impasses."]),
     ("EMDR", "Terapia do Trauma",
      ["Abordagem reconhecida pela OMS, com intervenções eficientes baseadas em evidências. Surgiu das descobertas da neurociência e se baseia na estimulação bilateral do cérebro, por meio de movimentos oculares, para o reprocessamento de memórias traumáticas e de eventos adversos.",
       "Faço uso do EMDR em situações específicas: quando as questões trazidas ao consultório se relacionam a eventos traumáticos ou muito estressores, presentes ou passados, que não foram adequadamente processados e podem estar na base dos sintomas atuais."]),
-    ("Psicoterapia Baseada em Evidências", "Formação mais recente (InPBE)",
-     ["Reúne o que a pesquisa científica já mostrou funcionar para cada tipo de demanda, a experiência clínica da terapeuta e as características, valores e preferências de cada pessoa.",
-      "Na prática, significa escolher caminhos com respaldo científico e acompanhar o progresso ao longo do processo, ajustando o trabalho quando necessário."]),
-    ("Psicossomática", "Quando corpo e emoção se encontram",
-     ["Muitas doenças têm um fator emocional associado ao seu surgimento e à sua manutenção. Na abordagem psicossomática, olhamos para a ligação direta entre a saúde emocional e a física, em um cuidado que dialoga com outras áreas da saúde.",
-      "É um campo de especialização da minha formação, que se soma às demais abordagens quando as queixas do corpo e as emoções caminham juntas."]),
+    ("Fenomenologia Existencial", "Uma das bases da Gestalt-terapia",
+     ["Aqui, a atitude do terapeuta é oferecer um espaço de cuidado e atenção plena, sem interpretações teóricas rígidas e prévias, para que você possa desvelar as muitas possibilidades de existir no mundo, para além das imposições externas do cotidiano.",
+      "O espaço terapêutico se torna um abrigo de franca interlocução e sem direcionamentos, em que você pode expressar limites, medos e expectativas, atribuir às suas experiências os seus próprios significados e conduzir as escolhas mais condizentes com o seu modo próprio de existir."]),
 ]
 
 def build_abordagens():
@@ -221,7 +215,7 @@ def build_abordagens():
 
 {CTA}'''
     return page("Abordagens — Desvendar Psicologia | Janete de Paiva Borges",
-                "Gestalt-Terapia, Fenomenologia Existencial, TCC, EMDR, Psicoterapia Baseada em Evidências e Psicossomática: as abordagens do trabalho de Janete de Paiva Borges.",
+                "TCC, Gestalt-Terapia, EMDR e Fenomenologia Existencial: as abordagens do trabalho de Janete de Paiva Borges.",
                 body, "/abordagens/", active="Abordagens")
 
 # ----------------------------------------------------------------------- BLOG
