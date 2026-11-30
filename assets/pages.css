@@ -1,6 +1,6 @@
 /* ===== Páginas internas: Abordagens, Blog e Artigos ===== */
 
-.nav-links a[aria-current]{ color: var(--paper); border-color: var(--accent-soft); }
+.nav-links a[aria-current]{ color: var(--primary-dark); border-color: var(--accent); }
 
 /* ---------- Topo das páginas ---------- */
 .page-hero{

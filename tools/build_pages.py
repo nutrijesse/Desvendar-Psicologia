@@ -87,9 +87,8 @@ def page(title, desc, body, canonical, active=None, og_type="website"):
 
 <header>
   <nav class="nav">
-    <a href="/" class="brand">
-      {BRAND_SVG}
-      <span class="brand-text">Desvendar<span>Psicologia</span></span>
+    <a href="/" class="brand" aria-label="Desvendar Psicologia — início">
+      <img class="brand-logo" src="/assets/logo-desvendar.png" alt="Desvendar Psicologia">
     </a>
     <ul class="nav-links" id="navLinks">
 {nav}
